@@ -6,8 +6,8 @@ public class Decant extends Productos{
     private String tipoAtomizador;
     
     //Creacion del constructor parametrizado invocando clase padre 
-    public Decant(String tamaño, String tipoAtomizador, String nombre, double precio, String marca, String concentracion) {
-        super( nombre, precio, marca, concentracion);
+    public Decant(String tamaño, String tipoAtomizador, int cantidad, String nombre, double precio, String marca, String concentracion) {
+        super( cantidad, nombre, precio, marca, concentracion);
         this.tamaño = tamaño;
         this.tipoAtomizador = tipoAtomizador;
     }
@@ -31,13 +31,14 @@ public class Decant extends Productos{
     
     @Override
     public void mostrarInfo (){
-        System.out.println("ID: " + getId());
-        System.out.println("Nombre: " + getNombre());
-        System.out.println("Marca: " + getMarca());
-        System.out.println("Precio: " + getPrecio());
+        System.out.println("ID:           " + getId());
+        System.out.println("Nombre:       " + getNombre());
+        System.out.println("Marca:        " + getMarca());
+        System.out.println("Precio:       " + getPrecio());
         System.out.println("Concentracion: " + getConcentracion());
-        System.out.println("Tamaño: " + this.tamaño);
+        System.out.println("Tamaño:       " + this.tamaño);
         System.out.println("Tipo de atomizador: " + this.tipoAtomizador);
+        System.out.println("Cantidad:     " + getCantidad());
     }
     
   
